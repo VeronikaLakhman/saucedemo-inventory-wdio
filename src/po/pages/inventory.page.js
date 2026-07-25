@@ -1,11 +1,18 @@
 const BasePage = require('./base.page');
+const HeaderComponent = require('../components/common/header.component');
 const SortComponent = require('../components/inventory/sort.component');
+const InventoryItemComponent = require('../components/inventory/inventory-item.component');
 
 class InventoryPage extends BasePage {
     constructor() {
         super('/inventory.html');
 
+        this.header = new HeaderComponent();
         this.sort = new SortComponent();
+    }
+
+    inventoryItem(productName){
+        return new InventoryItemComponent(productName);
     }
 
     get priceElements() {
