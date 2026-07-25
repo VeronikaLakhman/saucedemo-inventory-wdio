@@ -22,7 +22,13 @@ Locators: XPath (Focus on text-based selection).
 Parametrization: Use Data Provider for the items being added/removed.
 Documentation: Add a README.md explaining the sorting validation logic.
 
+## Environment Setup
+Create a ".env" file in the project root using ".env.example" as a template.
 
+```env
+STANDARD_USER=standard_user
+STANDARD_PASSWORD=secret_sauce
+```
 
 ## Sorting Validation Logic
 The sorting validation is performed by:
