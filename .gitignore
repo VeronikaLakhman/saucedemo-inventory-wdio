@@ -1,3 +1,5 @@
-node_modules
+node_modules/
 .env
 .DS_Store
+allure-results/
+allure-report/
