@@ -23,12 +23,30 @@ Parametrization: Use Data Provider for the items being added/removed.
 Documentation: Add a README.md explaining the sorting validation logic.
 
 ## Environment Setup
-Create a ".env" file in the project root using ".env.example" as a template.
+1. Install Node.js and ensure Firefox and Microsoft Edge are installed.
+
+2. Install project dependencies:
+```bash
+npm install
+```
+
+3. Create a ".env" file in the project root using ".env.example" as a template.
 
 ```env
 STANDARD_USER=standard_user
 STANDARD_PASSWORD=secret_sauce
 ```
+4. Run tests:
+```bash
+npm test
+```
+
+5. Generate and open the Allure report:
+```bash
+npm run allure:generate
+npm run allure:open
+```
+
 
 ## Sorting Validation Logic
 The sorting validation is performed by:
