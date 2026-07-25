@@ -25,4 +25,13 @@ describe('Inventory logic', () => {
 
         expect(actualPrices).toEqual(expectedPrices);
     });
+
+    it('should update cart badge after adding and removing items', async () => {
+        await inventoryPage.inventoryItem(inventoryData.products.backpack).addToCart();
+        await inventoryPage.inventoryItem(inventoryData.products.onesie).addToCart();
+        await expect(inventoryPage.header.cartBadge).toHaveText("2");
+
+        await inventoryPage.inventoryItem(inventoryData.products.backpack).remove();
+        await expect(inventoryPage.header.cartBadge).toHaveText("1");
+    });
 });
